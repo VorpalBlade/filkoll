@@ -126,8 +126,8 @@ fn search_in_file(
         .open(file_name)
         .with_context(|| format!("Failed to open {file_name} for reading"))?;
     // SAFETY:
-    // * When the file is written it is created anew, not overwritten in place. As
-    //   such it cannot change under us.
+    // * When the file is written it is created anew, not overwritten in place.
+    //   As such it cannot change under us.
     let mmap = unsafe { Mmap::map(&file) }
         .with_context(|| format!("Failed to memory map data file {file_name}"))?;
 

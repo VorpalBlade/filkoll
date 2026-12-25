@@ -67,10 +67,12 @@ fn main() -> eyre::Result<ExitCode> {
                 }
             };
             if cmd_not_found_handler && candidates.is_empty() {
-                // If we are in command-not-found handler mode and there are no candidates,
-                // we should exit with code 2 to signal this to the shell script function.
+                // If we are in command-not-found handler mode and there are no
+                // candidates, we should exit with code 2 to signal this to the
+                // shell script function.
                 //
-                // This is used to tell apart the case where we failed with an error (1).
+                // This is used to tell apart the case where we failed with an
+                // error (1).
                 return Ok(ExitCode::from(2u8));
             }
             candidates.sort();
@@ -80,8 +82,8 @@ fn main() -> eyre::Result<ExitCode> {
                 maxwidth1 = maxwidth1.max(candidate.repo.len() + candidate.package.len() + 1);
             }
             if cmd_not_found_handler {
-                // Since the vec is sorted, and we have at least one candidate, this will be
-                // true:
+                // Since the vec is sorted, and we have at least one candidate,
+                // this will be true:
                 let first = candidates.first().expect("candidates is not empty");
                 if first.distance == 0 {
                     writeln!(

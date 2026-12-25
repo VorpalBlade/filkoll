@@ -35,8 +35,8 @@ pub fn update(pacman_download: bool) -> eyre::Result<()> {
     let files = find_files()?;
     tracing::trace!("Found {} *.files", files.len());
 
-    // Create pair of regex based on PATH. We do this because parent() on a path is
-    // slow
+    // Create pair of regex based on PATH. We do this because parent() on a path
+    // is slow
     #[allow(unstable_name_collisions)]
     let prefilter_regex = std::env::var("PATH")
         .wrap_err("Failed to read PATH")?
@@ -58,8 +58,8 @@ pub fn update(pacman_download: bool) -> eyre::Result<()> {
         .collect::<CompactString>();
     let prefilter = regex::bytes::Regex::new(&prefilter_regex)?;
 
-    // There is no nice way to write this other than with chaining intersperse, so
-    // allow unstable name collisions.
+    // There is no nice way to write this other than with chaining intersperse,
+    // so allow unstable name collisions.
     #[allow(unstable_name_collisions)]
     let exact_regex = std::env::var("PATH")
         .wrap_err("Failed to read PATH")?
@@ -308,8 +308,8 @@ fn process_files_archive_inner(
         }
     }
 
-    // Now build a btree mapping file name to Vec<Record>. This is needed to get a
-    // sorted list in the next step.
+    // Now build a btree mapping file name to Vec<Record>. This is needed to get
+    // a sorted list in the next step.
     let mut binaries = BinariesData::new();
     for (dir, work) in package_map.into_iter() {
         if work.files.is_empty() {
@@ -318,8 +318,8 @@ fn process_files_archive_inner(
         let package = work
             .package
             .ok_or_else(|| eyre::eyre!("No package for {:?}", dir))?;
-        // We delay creating the package ref until here to avoid adding interning for
-        // packages without bin files
+        // We delay creating the package ref until here to avoid adding
+        // interning for packages without bin files
         let package = PackageRef(interner.intern(package.as_str()));
         for (file, dir) in work.files {
             binaries
