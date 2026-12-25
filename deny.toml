@@ -99,9 +99,10 @@ ignore = [
 allow = [
     "Apache-2.0",
     "BSD-2-Clause",
+    "BSD-3-Clause",
     "CC0-1.0",
-    "GPL-3.0",
     "GPL-3.0-only",
+    "GPL-3.0",
     "MIT",
     "Unicode-3.0",
     "Zlib",
