@@ -8,6 +8,13 @@ edited).
 For a possibly more edited message focused on the binary please see the github
 releases.
 
+## [0.2.10] - 2026-12-25
+
+### ⚙️ Other stuff
+
+- Format code with new rustfmt nightly behaviour.
+
+
 ## [0.2.9] - 2026-07-18
 
 ### ⚙️ Other stuff
