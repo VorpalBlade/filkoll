@@ -3,49 +3,49 @@ members = ["crates/*"]
 resolver = "2"
 
 [workspace.dependencies]
-anstream = "1.0.0"
-anstyle = "1.0.14"
-bstr = "1.13.0"
-camino = "1.2.4"
-clap = { version = "4.6.2", features = ["derive"] }
-clap_complete = "4.6.7"
-clap_mangen = "0.3.0"
+anstream = "1.0.1"
+anstyle = "1.0.15"
+bstr = "1.14.0"
+camino = "1.2.6"
+clap = { version = "4.6.10", features = ["derive"] }
+clap_complete = "4.6.12"
+clap_mangen = "0.3.4"
 color-eyre = "0.6.5"
 compact_str = { version = "0.10.0", features = ["smallvec"] }
-eyre = "0.6.12"
-flate2 = { version = "1.1.9", default-features = false, features = ["zlib-rs"] }
-hashbrown = "0.17.1"
-indoc = "2.0.7"
+eyre = "0.6.14"
+flate2 = { version = "1.1.11", default-features = false, features = ["zlib-rs"] }
+hashbrown = "0.17.2"
+indoc = "2.0.9"
 itertools = "0.15.0"
-memmap2 = "0.9.11"
+memmap2 = "0.9.12"
 mimalloc = "0.1.52"
 pretty_assertions = "1.4.1"
 rayon = "1.12.0"
-regex = { version = "1.13.1", default-features = false, features = [
+regex = { version = "1.13.2", default-features = false, features = [
     "perf",
     "std",
 ] }
-rkyv = { version = "0.8.17", features = [
+rkyv = { version = "0.8.18", features = [
     "aligned",
     "hashbrown-0_17",
     "smallvec-1",
 ] }
 rust-ini = "0.21.3"
-smallvec = { version = "1.15.2", features = [
+smallvec = { version = "1.16.7", features = [
     "const_generics",
     "const_new",
     "union",
 ] }
 strsim = "0.11.1"
-tar = "0.4.46"
-thiserror = "2.0.18"
-tracing = "0.1.44"
+tar = "0.4.47"
+thiserror = "2.0.24"
+tracing = "0.1.45"
 tracing-error = "0.2.1"
-tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
+tracing-subscriber = { version = "0.3.24", features = ["env-filter"] }
 type_hash = "0.3.0"
 xz2 = { version = "0.1.7", features = ["static"] }
-zerocopy = { version = "0.8.54", features = ["derive"] }
-zstd = "0.13.3"
+zerocopy = { version = "0.8.66", features = ["derive"] }
+zstd = "0.13.6"
 
 [workspace.lints.rust]
 elided_lifetimes_in_paths = "warn"
