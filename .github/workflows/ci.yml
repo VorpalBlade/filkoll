@@ -16,11 +16,11 @@ concurrency:
 jobs:
   lints:
     name: "Lint"
-    uses: ./.github/workflows/act_lint.yml
+    uses: $/.github/workflows/act_lint.yml
     permissions:
       contents: read
       security-events: write
 
   build:
     name: "Build"
-    uses: ./.github/workflows/act_build.yml
+    uses: $/.github/workflows/act_build.yml

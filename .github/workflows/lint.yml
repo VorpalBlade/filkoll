@@ -11,7 +11,7 @@ concurrency:
 jobs:
   lints:
     name: "Run lints"
-    uses: ./.github/workflows/act_lint.yml
+    uses: $/.github/workflows/act_lint.yml
     permissions:
       contents: read
       security-events: write
