@@ -8,6 +8,13 @@ edited).
 For a possibly more edited message focused on the binary please see the github
 releases.
 
+## [0.2.11] - 2027-01-02
+
+### ⚙️ Other stuff
+
+- Update Cargo.lock dependencies
+
+
 ## [0.2.10] - 2026-12-25
 
 ### ⚙️ Other stuff
